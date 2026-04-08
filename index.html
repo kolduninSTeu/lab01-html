@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Головна сторінка мого першого HTML-сайту.">
+    <title>Мій перший HTML-сайт</title>
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/responsive.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <nav class="nav-list">
+                <a href="./index.html" class="active">Головна</a>
+                <a href="./pages/about.html">Про мене</a>
+                <a href="./pages/contact.html">Контакти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section">
+        <div class="card">
+            <h1>Вітаю!</h1>
+            <p>Це моя <strong>перша практична робота з CSS</strong>. Я вчуся робити сайти красивими та адаптивними.</p>
+        </div>
+
+        <div class="card">
+            <h2>Мої хобі та цілі</h2>
+            <ul>
+                <li>Програмування</li>
+                <li>Читання книг</li>
+            </ul>
+            <ol>
+                <li>Вивчити основи HTML.</li>
+                <li>Зрозуміти стилізацію за допомогою CSS.</li>
+            </ol>
+        </div>
+
+        <div class="card">
+            <h2>Трохи візуалу</h2>
+            <figure>
+                <img src="./assets/img/profile.jpg" alt="Фото" class="responsive-img">
+                <figcaption>картинка</figcaption>
+            </figure>
+        </div>
+
+        <div class="card">
+            <h2>Розклад навчання</h2>
+            <table class="styled-table">
+                <caption>Мій розклад на тиждень</caption>
+                <thead>
+                    <tr>
+                        <th>День</th>
+                        <th>Предмет</th>
+                        <th>Час</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Понеділок</td>
+                        <td>Web-програмування</td>
+                        <td>10:00 - 11:30</td>
+                    </tr>
+                    <tr>
+                        <td>Середа</td>
+                        <td>Основи баз даних</td>
+                        <td>12:00 - 13:30</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Коляда Максим. Всі права захищено(мабуть).</p>
+        </div>
+    </footer>
+</body>
+</html>

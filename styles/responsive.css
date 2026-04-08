@@ -1,0 +1,35 @@
+/* Правила для екранів шириною 768px і менше (планшети та мобільні) */
+@media (max-width: 768px) {
+    
+    /* Меню перетворюється на колонку */
+    .nav-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .nav-list a {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Медіа-картки (відео та аудіо) стають одна під одною */
+    .media-flex-container {
+        flex-direction: column;
+    }
+
+    /* Зменшуємо шрифти для мобільних */
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    /* Зменшуємо внутрішні відступи в картках */
+    .card {
+        padding: 15px;
+    }
+}

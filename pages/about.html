@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Про мене - Мій перший HTML-сайт</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/responsive.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <nav class="nav-list">
+                <a href="../index.html">Головна</a>
+                <a href="./about.html" class="active">Про мене</a>
+                <a href="./contact.html">Контакти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section">
+        <div class="card">
+            <h1>Про мене</h1>
+            <p>Тут розташовані мої медіафайли. Завдяки Flexbox вони виглядають охайно.</p>
+        </div>
+
+        <div class="media-flex-container">
+            <div class="card media-card">
+                <h2>Моє відео</h2>
+                <video controls class="responsive-video">
+                    <source src="../assets/media/demo.mp4" type="video/mp4">
+                    Ваш браузер не підтримує відео.
+                </video>
+            </div>
+
+            <div class="card media-card">
+                <h2>Мій аудіотрек</h2>
+                <audio controls class="responsive-audio">
+                    <source src="../assets/media/demo.mp3" type="audio/mpeg">
+                    Ваш браузер не підтримує аудіо.
+                </audio>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Коляда Максим</p>
+        </div>
+    </footer>
+</body>
+</html>
